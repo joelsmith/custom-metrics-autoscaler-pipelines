@@ -10608,7 +10608,7 @@ relatedImages:
   name: keda-operator
 schema: olm.bundle
 ---
-image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-operator-bundle@sha256:61eb3c7dbe4137ca96a80db813af7e5b520b07e38372db9a908c20b993232786
+image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-operator-bundle@sha256:c96d998606423fca6fa1331106868eebe8d5a0280311d8ff123ee35a7127ef0f
 name: custom-metrics-autoscaler.v2.20.2-2
 package: openshift-custom-metrics-autoscaler-operator
 properties:
@@ -10827,8 +10827,8 @@ properties:
       categories: Cloud Provider
       certified: "false"
       console.openshift.io/operator-monitoring-default: "true"
-      containerImage: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-rhel9-operator@sha256:92b3fb6a0bbd4251e831ef7aabb7f8b03a5e02a6c3348ec0d02021f503949d32
-      createdAt: 10 Dec 2026, 09:29
+      containerImage: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-rhel9-operator@sha256:58ef03d28eb107288afc355d898d5760cfdcb0bfae78725ebe2e2652c34d0332
+      createdAt: 10 Dec 2026, 16:51
       description: Custom Metrics Autoscaler Operator, an event-driven autoscaler
         based upon KEDA
       features.operators.openshift.io/cnf: "false"
@@ -11233,20 +11233,20 @@ properties:
     provider:
       name: Red Hat
 relatedImages:
-- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-operator-bundle@sha256:61eb3c7dbe4137ca96a80db813af7e5b520b07e38372db9a908c20b993232786
+- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-operator-bundle@sha256:c96d998606423fca6fa1331106868eebe8d5a0280311d8ff123ee35a7127ef0f
   name: ""
-- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-adapter-rhel9@sha256:e083b2f3a1bc4cc586de55bed3b841364dc412e0d940d6265fad90d33002cef2
+- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-adapter-rhel9@sha256:4d7c255f4f046ccdf40b6985fd166002acb5253bdafc8efaf9b6eaa778e83dc1
   name: keda-adapter
-- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-admission-webhooks-rhel9@sha256:7ed6ef5ed2bf2c5889a84143f89989496f5f9502598f46b281a67b224931cfce
+- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-admission-webhooks-rhel9@sha256:f42274bfb7dfb41e4129f0a284706f23c1c4196dcb518f8f74e69397ff04386f
   name: keda-webhooks
-- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-http-add-on-interceptor-rhel9@sha256:3a990d20ac6b564ed1ac18444e73db8c65abc623c7e8e25e860afbdc66d8646e
+- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-http-add-on-interceptor-rhel9@sha256:be144a08ddffc0a6ffd02e565b9b7405e593615d77ca1f9289cad573704b5b5c
   name: http-addon-interceptor
-- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-http-add-on-operator-rhel9@sha256:5719cb63af14b7a19deb4c38b3e70b911e3b681992c6d6608cd89ca4523cf5b5
+- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-http-add-on-operator-rhel9@sha256:e459fab41c30e4d6633a44eb40f22ce35a03ed45bd3ba8a6ec2a16028deb95f9
   name: http-addon-operator
-- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-http-add-on-scaler-rhel9@sha256:e0cac9cfa7855f296a90f40809a728ffa6efba05cd1c0bd3ed5189d358484c89
+- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-http-add-on-scaler-rhel9@sha256:0ad4c754c1b8fe399ab7dadda8455c37488a5f55f6e00837f0637265b9773ebc
   name: http-addon-scaler
-- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-rhel9-operator@sha256:92b3fb6a0bbd4251e831ef7aabb7f8b03a5e02a6c3348ec0d02021f503949d32
+- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-rhel9-operator@sha256:58ef03d28eb107288afc355d898d5760cfdcb0bfae78725ebe2e2652c34d0332
   name: cma-operator
-- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-rhel9@sha256:8d9edeace443b098691ae2fcbe11b84ed5913cdb1f70374e04488b889f04094a
+- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-rhel9@sha256:b99460f5ec4839976a9e565425ab4e791f96dd469d275fc4f1fe0df8c9507dff
   name: keda-operator
 schema: olm.bundle

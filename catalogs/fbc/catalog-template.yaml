@@ -102,7 +102,7 @@ entries:
   schema: olm.bundle
 - image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-operator-bundle@sha256:7f6dfd1c74e9b87856ee8fb2b914ccd7d1ac4659ce4aa1ac7993947aaf94702a
   schema: olm.bundle
-- image: quay.io/redhat-user-workloads/cma-podauto-tenant/custom-metrics-autoscaler-operator-bundle@sha256:61eb3c7dbe4137ca96a80db813af7e5b520b07e38372db9a908c20b993232786
+- image: quay.io/redhat-user-workloads/cma-podauto-tenant/custom-metrics-autoscaler-operator-bundle@sha256:c96d998606423fca6fa1331106868eebe8d5a0280311d8ff123ee35a7127ef0f
   schema: olm.bundle
 schema: olm.template.basic
 
