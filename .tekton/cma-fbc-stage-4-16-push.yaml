@@ -414,6 +414,17 @@ spec:
       optional: true
     - name: netrc
       optional: true
+  taskRunSpecs:
+  # The FIPS check renders the whole redhat-operator-index:v4.16 in this step,
+  # which no longer fits in the task's default 6Gi and gets OOM-killed.
+  - pipelineTaskName: fbc-fips-check-oci-ta
+    stepSpecs:
+    - name: get-unique-related-images
+      computeResources:
+        requests:
+          memory: 12Gi
+        limits:
+          memory: 12Gi
   taskRunTemplate:
     serviceAccountName: build-pipeline-cma-fbc-stage-4-16
   workspaces:
