@@ -60,6 +60,9 @@ entries:
   - name: custom-metrics-autoscaler.v2.20.2-1
     replaces: custom-metrics-autoscaler.v2.19.0-4
     skipRange: '>=2.7.1 <2.20.2-1'
+  - name: custom-metrics-autoscaler.v2.20.2-2
+    replaces: custom-metrics-autoscaler.v2.20.2-1
+    skipRange: '>=2.7.1 <2.20.2-2'
   name: stable
   package: openshift-custom-metrics-autoscaler-operator
   schema: olm.channel
@@ -97,7 +100,9 @@ entries:
   schema: olm.bundle
 - image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-operator-bundle@sha256:fb5af084f4afae982140fc161592323bf5a53aeef3855f79d042b84335791573
   schema: olm.bundle
-- image: quay.io/redhat-user-workloads/cma-podauto-tenant/custom-metrics-autoscaler-operator-bundle@sha256:7f6dfd1c74e9b87856ee8fb2b914ccd7d1ac4659ce4aa1ac7993947aaf94702a
+- image: registry.redhat.io/custom-metrics-autoscaler/custom-metrics-autoscaler-operator-bundle@sha256:7f6dfd1c74e9b87856ee8fb2b914ccd7d1ac4659ce4aa1ac7993947aaf94702a
+  schema: olm.bundle
+- image: quay.io/redhat-user-workloads/cma-podauto-tenant/custom-metrics-autoscaler-operator-bundle@sha256:61eb3c7dbe4137ca96a80db813af7e5b520b07e38372db9a908c20b993232786
   schema: olm.bundle
 schema: olm.template.basic
 
